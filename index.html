@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Post - API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <section class="container">
+            <h1>Criar Novo Post</h1>
+            
+            <!-- Formulário de Entrada (Requisito 1.1) -->
+            <form id="formulario-post">
+                <div class="campo">
+                    <label for="titulo-input">Título do Post:</label>
+                    <input type="text" id="titulo-input" placeholder="Digite o título..." required>
+                </div>
+
+                <div class="campo">
+                    <label for="conteudo-input">Conteúdo:</label>
+                    <textarea id="conteudo-input" placeholder="O que você está pensando?" required></textarea>
+                </div>
+
+                <button type="submit" id="btn-postar">Postar Agora</button>
+            </form>
+
+            <hr>
+
+            <!-- Área de Saída/Renderização (Requisito 1.2) -->
+            <article id="post-renderizado" class="post-card">
+                <h2>Visualização do Post:</h2>
+                <h3 id="renderizador-titulo">O título aparecerá aqui...</h3>
+                <p id="renderizador-conteudo">O conteúdo aparecerá aqui após o envio.</p>
+                <span id="feedback-api"></span>
+            </article>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
